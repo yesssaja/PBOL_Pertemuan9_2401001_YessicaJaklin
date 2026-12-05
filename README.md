@@ -1,4 +1,4 @@
-# PBOL_Pertemuan9_2401001_YessicaJaklin
+# PBOL_Pertemuan9_251402001_YessicaJaklin
 
 Aplikasi desktop **Galeri Hewan** berbasis Java Swing (`JFrame`) untuk tugas individu **Praktikum Pemrograman Berorientasi Objek Lanjutan (PBOL) Pertemuan 9** dengan topik *Menus, Mouse Events & Project Preparation*.
 
