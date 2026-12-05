@@ -4,7 +4,9 @@ Aplikasi desktop **Galeri Hewan** berbasis Java Swing (`JFrame`) untuk tugas ind
 
 
 **Nama :**  Yessica Jaklin
+
 **NIM :** 251402001
+
 **Sesi :** A1
 
 ## Deskripsi Aplikasi
